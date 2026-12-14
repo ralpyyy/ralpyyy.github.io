@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ralp James Philip Fuentes | BSEMC Portfolio</title>
+    <meta name="description" content="Portfolio of Ralp James Philip Fuentes, a BSEMC student at the State University of Northern Negros focused on 2D animation, Godot, and PHP/MySQL.">
+    <meta name="theme-color" content="#030804">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23030804'/><text x='32' y='46' font-family='monospace' font-size='38' fill='%2300ff41' text-anchor='middle'>R</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="editor.css">
+    <script>
+        document.documentElement.classList.add('js');
+        if (new URLSearchParams(location.search).has('fx')) {
+            document.documentElement.classList.add('fx');
+        }
+    </script>
+</head>
+<body class="booting">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="boot" id="boot" aria-hidden="true">
+        <div class="boot__inner">
+            <pre class="boot__log" id="bootLog"></pre>
+            <div class="boot__bar"><span id="bootBar"></span></div>
+            <p class="boot__hint">press any key to skip</p>
+        </div>
+    </div>
+    <noscript>
+        <style>.boot { display: none; } body.booting { overflow: auto; }</style>
+    </noscript>
+
+    <canvas id="rain" class="rain" aria-hidden="true"></canvas>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="nav">
+        <div class="nav__inner">
+            <a class="brand" href="#home">
+                <span class="brand__mark">RJF</span><span class="brand__path">://portfolio</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav__links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero__grid">
+                <div class="hero__copy">
+                    <p class="eyebrow"><span class="eyebrow__mark">//</span> <span data-edit>State University of Northern Negros</span></p>
+                    <h1 class="glitch" id="hero-title" data-text="Ralp James Philip Fuentes"><span data-edit>Ralp James Philip Fuentes</span></h1>
+                    <p class="hero__role">
+                        <span class="prompt">&gt;</span> <span data-edit>BSEMC Student</span>
+                        <span class="sep">/</span> <span data-edit>2nd Year</span>
+                        <span class="sep">/</span> <span data-edit>2D Animation</span>
+                    </p>
+                    <p class="hero__tagline" data-edit>Bringing characters and stories to life — one frame at a time.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn--solid" href="#projects">View Projects</a>
+                        <a class="btn" href="#works">Creative Works</a>
+                    </div>
+                </div>
+
+                <div class="hero__id">
+                    <div class="idcard">
+                        <div class="idcard__top">
+                            <span>SUBJECT ID</span>
+                            <span>NO. 02</span>
+                        </div>
+                        <div class="idcard__avatar" role="img" aria-label="Terminal-style avatar showing the initials R J F">
+                            <span class="idcard__initials" data-edit>RJF</span>
+                            <span class="idcard__scan" aria-hidden="true"></span>
+                        </div>
+                        <dl class="idcard__info">
+                            <div><dt>NAME</dt><dd data-edit>R.J.P. Fuentes</dd></div>
+                            <div><dt>PROGRAM</dt><dd data-edit>BSEMC</dd></div>
+                            <div><dt>FOCUS</dt><dd data-edit>2D Animation</dd></div>
+                            <div><dt>YEAR</dt><dd data-edit>2nd</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="about" aria-labelledby="about-title">
+            <header class="section__head">
+                <p class="section__num">01</p>
+                <h2 id="about-title">About Me</h2>
+            </header>
+            <div class="about__grid">
+                <div class="about__text">
+                    <p data-edit>
+                        I'm a second-year BSEMC student at the State University of Northern Negros,
+                        focused on 2D animation. I like taking a simple idea and turning it into a
+                        character or a short sequence — planning the key poses, timing the motion,
+                        and cleaning up each frame in FlipaClip.
+                    </p>
+                    <p data-edit>
+                        Outside animation, I'm building my foundation in web development with PHP and
+                        MySQL, and I've started learning Godot to see how animation and interaction
+                        come together in games. My goal is to grow into an animator who can work
+                        across short films, games, and interactive media.
+                    </p>
+                    <p data-edit>
+                        This portfolio is where I collect the work I'm proud of and track how it
+                        improves each semester.
+                    </p>
+                </div>
+                <ul class="facts">
+                    <li><span>Program</span><strong data-edit>BSEMC</strong></li>
+                    <li><span>Year Level</span><strong data-edit>2nd Year</strong></li>
+                    <li><span>School</span><strong data-edit>State University of Northern Negros</strong></li>
+                    <li><span>Focus</span><strong data-edit>2D Animation</strong></li>
+                    <li><span>Learning</span><strong data-edit>Godot &amp; PHP/MySQL</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section reveal" id="skills" aria-labelledby="skills-title">
+            <header class="section__head">
+                <p class="section__num">02</p>
+                <h2 id="skills-title">Skills &amp; Tools</h2>
+            </header>
+            <div class="skills__grid">
+                <article class="panel skill">
+                    <p class="panel__label">// creative</p>
+                    <h3 data-edit>2D Animation</h3>
+                    <p data-edit>Frame-by-frame character animation with attention to key poses, timing, and clean loops.</p>
+                    <ul class="tags">
+                        <li data-edit>Frame-by-frame</li>
+                        <li data-edit>Key poses</li>
+                        <li data-edit>Timing</li>
+                        <li data-edit>Clean-up</li>
+                    </ul>
+                </article>
+                <article class="panel skill">
+                    <p class="panel__label">// technical</p>
+                    <h3 data-edit>PHP &amp; MySQL</h3>
+                    <p data-edit>Building simple data-driven pages and connecting forms to a MySQL database.</p>
+                    <ul class="tags">
+                        <li data-edit>PHP</li>
+                        <li data-edit>MySQL</li>
+                        <li data-edit>Forms</li>
+                        <li data-edit>Data handling</li>
+                    </ul>
+                </article>
+                <article class="panel skill">
+                    <p class="panel__label">// tools</p>
+                    <h3 data-edit>Godot &amp; FlipaClip</h3>
+                    <p data-edit>FlipaClip for drawing and animating frames; Godot for learning 2D game structure and interaction.</p>
+                    <ul class="tags">
+                        <li data-edit>FlipaClip</li>
+                        <li data-edit>Godot</li>
+                        <li data-edit>2D workflow</li>
+                    </ul>
+                </article>
+            </div>
+            <p class="note-line">// Only skills and tools I have actually used are listed here.</p>
+        </section>
+
+        <section class="section reveal" id="projects" aria-labelledby="projects-title">
+            <header class="section__head">
+                <p class="section__num">03</p>
+                <h2 id="projects-title">Projects</h2>
+            </header>
+            <div class="projects">
+                <article class="panel project">
+                    <div class="project__media">
+                        <img src="assets/projects/neon-runner.svg" width="800" height="500" loading="lazy"
+                             alt="Neon Runner mockup: a running character on a glowing grid under a green wireframe city">
+                    </div>
+                    <div class="project__body">
+                        <div class="project__meta">
+                            <span class="badge badge--wip" data-edit>Work in Progress</span>
+                            <span data-edit>2D Game · Godot</span>
+                        </div>
+                        <h3 data-edit>Neon Runner</h3>
+                        <p data-edit>
+                            A side-scrolling runner where a courier dashes through a collapsing neon
+                            city. I'm handling the character animation, obstacle timing, and basic
+                            scoring as I learn Godot.
+                        </p>
+                        <dl class="project__specs">
+                            <div><dt>Role</dt><dd data-edit>Solo developer &amp; animator</dd></div>
+                            <div><dt>Tools</dt><dd data-edit>Godot, FlipaClip</dd></div>
+                            <div><dt>Status</dt><dd data-edit>Work in Progress</dd></div>
+                        </dl>
+                    </div>
+                </article>
+
+                <article class="panel project">
+                    <div class="project__media">
+                        <img src="assets/projects/campus-event-tracker.svg" width="800" height="500" loading="lazy"
+                             alt="Campus Event Tracker mockup: a dark dashboard with event statistics and a schedule table">
+                    </div>
+                    <div class="project__body">
+                        <div class="project__meta">
+                            <span class="badge badge--academic" data-edit>Academic Project</span>
+                            <span data-edit>Web System · PHP/MySQL</span>
+                        </div>
+                        <h3 data-edit>Campus Event Tracker</h3>
+                        <p data-edit>
+                            A simple web system for posting and tracking campus events. I worked on
+                            the PHP pages and the MySQL tables for events, organizers, and schedules.
+                        </p>
+                        <dl class="project__specs">
+                            <div><dt>Role</dt><dd data-edit>Backend developer</dd></div>
+                            <div><dt>Tools</dt><dd data-edit>PHP, MySQL</dd></div>
+                            <div><dt>Status</dt><dd data-edit>Academic Project</dd></div>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="works" aria-labelledby="works-title">
+            <header class="section__head">
+                <p class="section__num">04</p>
+                <h2 id="works-title">Creative Works</h2>
+            </header>
+            <div class="works">
+                <article class="panel work">
+                    <div class="work__media">
+                        <img src="assets/works/first-light.svg" width="600" height="400" loading="lazy"
+                             alt="First Light artwork: a silhouette watching a glowing green sun rise over the water">
+                    </div>
+                    <div class="work__body">
+                        <span class="badge" data-edit>2D Animation</span>
+                        <h3 data-edit>First Light</h3>
+                        <p data-edit>A short loop of a figure watching a neon sunrise, made to practice easing, light changes, and clean silhouettes.</p>
+                        <div class="work__specs"><span data-edit>FlipaClip</span><span data-edit>2026</span></div>
+                    </div>
+                </article>
+
+                <article class="panel work">
+                    <div class="work__media">
+                        <img src="assets/works/walk-cycle.svg" width="600" height="400" loading="lazy"
+                             alt="Walk Cycle Study artwork: four animation frames of a stick figure walking">
+                    </div>
+                    <div class="work__body">
+                        <span class="badge badge--academic" data-edit>Animation Study</span>
+                        <h3 data-edit>Walk Cycle Study</h3>
+                        <p data-edit>A frame-by-frame walk cycle built to practice weight, contact poses, and consistent timing.</p>
+                        <div class="work__specs"><span data-edit>FlipaClip</span><span data-edit>2025</span></div>
+                    </div>
+                </article>
+
+                <article class="panel work">
+                    <div class="work__media">
+                        <img src="assets/works/neon-dreams.svg" width="600" height="400" loading="lazy"
+                             alt="Neon Dreams artwork: a figure with an umbrella in a rainy neon city at night">
+                    </div>
+                    <div class="work__body">
+                        <span class="badge badge--concept" data-edit>Concept</span>
+                        <h3 data-edit>Neon Dreams</h3>
+                        <p data-edit>A concept sequence of a character moving through a rain-soaked city, exploring camera pans, parallax layers, and mood lighting.</p>
+                        <div class="work__specs"><span data-edit>FlipaClip</span><span data-edit>2026</span></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="contact" aria-labelledby="contact-title">
+            <header class="section__head">
+                <p class="section__num">05</p>
+                <h2 id="contact-title">Contact</h2>
+            </header>
+            <div class="contact__grid">
+                <div class="contact__copy">
+                    <h3 data-edit>Open a channel</h3>
+                    <p data-edit>
+                        My latest projects and practice work are on GitHub. My email and other
+                        profiles will be added here once they're ready.
+                    </p>
+                    <p class="note-line">// No private information is published on this site.</p>
+                </div>
+                <ul class="contact__links">
+                    <li><span data-edit>GitHub</span><em data-edit><a href="https://github.com/ralpyyy" target="_blank" rel="noopener noreferrer">github.com/ralpyyy</a></em></li>
+                    <li class="contact__pending"><span data-edit>Email</span><em data-edit>Coming soon</em></li>
+                    <li><span data-edit>School</span><em data-edit>State University of Northern Negros</em></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year">2026</span> Ralp James Philip Fuentes · BSEMC 2nd Year</p>
+        <p class="fx-hint">Reduced motion is on · <a href="index.html?fx=1">enable Matrix effects</a></p>
+        <p>Built with HTML &amp; CSS · <a class="edit-entry" href="?edit=1" hidden>Edit page</a> · <a href="#home">Back to top ↑</a></p>
+    </footer>
+
+    <template id="tpl-project">
+        <article class="panel project">
+            <div class="project__media">
+                <img src="assets/placeholder.svg" width="800" height="500" loading="lazy" alt="Placeholder image for a new project">
+            </div>
+            <div class="project__body">
+                <div class="project__meta">
+                    <span class="badge badge--wip" data-edit>Draft</span>
+                    <span data-edit>Category</span>
+                </div>
+                <h3 data-edit>New Project</h3>
+                <p data-edit>Describe this project, your role, and what it does.</p>
+                <dl class="project__specs">
+                    <div><dt>Role</dt><dd data-edit>Your role</dd></div>
+                    <div><dt>Tools</dt><dd data-edit>Tools used</dd></div>
+                    <div><dt>Status</dt><dd data-edit>Draft</dd></div>
+                </dl>
+            </div>
+        </article>
+    </template>
+
+    <template id="tpl-work">
+        <article class="panel work">
+            <div class="work__media">
+                <img src="assets/placeholder.svg" width="600" height="400" loading="lazy" alt="Placeholder image for a new creative work">
+            </div>
+            <div class="work__body">
+                <span class="badge" data-edit>Artwork</span>
+                <h3 data-edit>New Work</h3>
+                <p data-edit>Describe this piece, the idea behind it, and what you practiced.</p>
+                <div class="work__specs"><span data-edit>Tool</span><span data-edit>Year</span></div>
+            </div>
+        </article>
+    </template>
+
+    <template id="tpl-skill">
+        <article class="panel skill">
+            <p class="panel__label">// skill</p>
+            <h3 data-edit>New Skill</h3>
+            <p data-edit>Describe this skill.</p>
+            <ul class="tags">
+                <li data-edit>Tag</li>
+            </ul>
+        </article>
+    </template>
+
+    <script src="editor.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

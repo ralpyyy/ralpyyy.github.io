@@ -1,0 +1,294 @@
+/* =========================================================
+   RJF://PORTFOLIO — editor layer
+   Only active when ?edit=1 (body.editing / html.edit-mode)
+   ========================================================= */
+
+/* Editable fields */
+body.editing [data-edit] {
+    position: relative;
+    outline: 1px dashed rgba(0, 255, 65, 0.35);
+    outline-offset: 3px;
+    border-radius: 2px;
+    cursor: text;
+    transition: background 0.15s ease, outline-color 0.15s ease;
+}
+
+body.editing [data-edit]:hover {
+    background: rgba(0, 255, 65, 0.06);
+    outline-color: rgba(0, 255, 65, 0.65);
+}
+
+body.editing [data-edit]:focus {
+    outline: 2px solid var(--green);
+    background: rgba(0, 255, 65, 0.08);
+    box-shadow: 0 0 0 4px rgba(0, 255, 65, 0.08);
+}
+
+body.editing [contenteditable] a {
+    pointer-events: none;
+}
+
+/* Keep the toolbar from covering content */
+body.editing {
+    padding-bottom: 150px;
+}
+
+/* ---------------------------
+   Toolbar
+   --------------------------- */
+
+.edit-bar {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    z-index: 150;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    width: max-content;
+    max-width: calc(100vw - 24px);
+    padding: 10px 14px;
+    border: 1px solid var(--line-strong);
+    background: rgba(3, 10, 5, 0.96);
+    box-shadow:
+        0 18px 50px rgba(0, 0, 0, 0.65),
+        0 0 30px rgba(0, 255, 65, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transform: translateX(-50%);
+    font-family: var(--font-mono);
+}
+
+.edit-bar__status {
+    padding-right: 6px;
+    color: var(--green);
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    white-space: nowrap;
+}
+
+.edit-bar__status[data-dirty="true"] {
+    color: #ffd166;
+}
+
+.edit-bar button {
+    padding: 7px 12px;
+    border: 1px solid var(--line);
+    background: rgba(0, 255, 65, 0.05);
+    color: var(--green-soft);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.edit-bar button:hover,
+.edit-bar button:focus-visible {
+    border-color: var(--green);
+    background: rgba(0, 255, 65, 0.14);
+    color: var(--green);
+}
+
+.edit-bar button[data-action="save"] {
+    border-color: var(--green);
+    background: var(--green);
+    color: #021006;
+}
+
+.edit-bar button[data-action="save"]:hover {
+    background: #9dffb5;
+}
+
+.edit-bar button[data-action="reset"] {
+    border-color: rgba(255, 95, 86, 0.5);
+    color: #ff8a80;
+}
+
+.edit-bar__hint {
+    flex-basis: 100%;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.66rem;
+    letter-spacing: 0.02em;
+}
+
+/* ---------------------------
+   Card controls
+   --------------------------- */
+
+body.editing .project__media,
+body.editing .work__media {
+    position: relative;
+}
+
+.edit-remove {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 5;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgba(255, 95, 86, 0.6);
+    background: rgba(20, 4, 4, 0.9);
+    color: #ff8a80;
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.edit-remove:hover {
+    background: #ff5f56;
+    color: #1a0302;
+}
+
+.edit-image {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    z-index: 5;
+    padding: 7px 10px;
+    border: 1px solid var(--line-strong);
+    background: rgba(3, 10, 5, 0.92);
+    color: var(--green);
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.edit-image:hover {
+    background: var(--green);
+    color: #021006;
+}
+
+.edit-link {
+    padding: 4px 8px;
+    border: 1px solid var(--line);
+    background: rgba(0, 255, 65, 0.05);
+    color: var(--green-soft);
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.edit-link:hover {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.edit-add {
+    display: block;
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: 1px dashed var(--line-strong);
+    background: rgba(0, 255, 65, 0.03);
+    color: var(--green-soft);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.edit-add:hover {
+    border-color: var(--green);
+    background: rgba(0, 255, 65, 0.1);
+    color: var(--green);
+}
+
+.edit-add--small {
+    width: auto;
+    margin: 12px 0 0;
+    padding: 5px 9px;
+    font-size: 0.64rem;
+}
+
+body.editing .contact__links li {
+    flex-wrap: wrap;
+}
+
+/* ---------------------------
+   Toast
+   --------------------------- */
+
+.edit-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 120px;
+    z-index: 160;
+    max-width: calc(100vw - 32px);
+    padding: 10px 16px;
+    border: 1px solid var(--line-strong);
+    background: rgba(3, 10, 5, 0.97);
+    color: var(--green-soft);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    letter-spacing: 0.03em;
+    text-align: center;
+    transform: translate(-50%, 12px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.edit-toast.is-visible {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+.edit-file {
+    position: fixed;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* ---------------------------
+   Responsive
+   --------------------------- */
+
+@media (max-width: 720px) {
+    body.editing {
+        padding-bottom: 190px;
+    }
+
+    .edit-bar {
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: auto;
+        max-width: none;
+        gap: 6px;
+        padding: 10px;
+        transform: none;
+    }
+
+    .edit-bar__status {
+        flex-basis: 100%;
+    }
+
+    .edit-bar button {
+        flex: 1 1 auto;
+        padding: 8px 6px;
+        font-size: 0.64rem;
+    }
+
+    .edit-bar__hint {
+        display: none;
+    }
+
+    .edit-toast {
+        bottom: 168px;
+    }
+}

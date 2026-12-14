@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-labelledby="wcTitle">
+  <title id="wcTitle">Walk Cycle Study: four green animation frames showing a stick figure walking</title>
+  <defs>
+    <pattern id="wcScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="400" fill="#04100a"/>
+
+  <text x="30" y="40" fill="#7dffa4" font-family="'Courier New', monospace" font-size="14" letter-spacing="3">WALK CYCLE // STUDY</text>
+  <text x="570" y="40" fill="#2f8a4f" font-family="'Courier New', monospace" font-size="10" text-anchor="end">FLIPACLIP 2025</text>
+
+  <!-- panels -->
+  <g fill="none" stroke="#00ff41" stroke-opacity="0.18" stroke-dasharray="4 6">
+    <rect x="30" y="70" width="114" height="270"/>
+    <rect x="172" y="70" width="114" height="270"/>
+    <rect x="314" y="70" width="114" height="270"/>
+    <rect x="456" y="70" width="114" height="270"/>
+  </g>
+
+  <g fill="#2f8a4f" font-family="'Courier New', monospace" font-size="11" letter-spacing="1">
+    <text x="42" y="94">01</text>
+    <text x="184" y="94">02</text>
+    <text x="326" y="94">03</text>
+    <text x="468" y="94">04</text>
+  </g>
+
+  <!-- frame 1 -->
+  <g transform="translate(30 0)">
+    <line x1="14" y1="322" x2="100" y2="322" stroke="#00ff41" stroke-opacity="0.25" stroke-dasharray="3 5"/>
+    <g fill="none" stroke="#00ff41" stroke-width="5" stroke-linecap="round">
+      <circle cx="57" cy="118" r="11" fill="#04100a"/>
+      <path d="M57 129 V205"/>
+      <path d="M57 148 L35 178 L30 196"/>
+      <path d="M57 148 L79 172 L88 166"/>
+      <path d="M57 205 L39 260 L31 315"/>
+      <path d="M57 205 L73 258 L83 312"/>
+    </g>
+    <path d="M24 232 q6 30 18 54" fill="none" stroke="#7dffa4" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+  </g>
+
+  <!-- frame 2 -->
+  <g transform="translate(172 0)">
+    <line x1="14" y1="322" x2="100" y2="322" stroke="#00ff41" stroke-opacity="0.25" stroke-dasharray="3 5"/>
+    <g fill="none" stroke="#00ff41" stroke-width="5" stroke-linecap="round">
+      <circle cx="57" cy="114" r="11" fill="#04100a"/>
+      <path d="M57 125 V200"/>
+      <path d="M57 144 L45 176 L40 194"/>
+      <path d="M57 144 L69 174 L66 190"/>
+      <path d="M57 200 L51 258 L53 315"/>
+      <path d="M57 200 L65 256 L69 315"/>
+    </g>
+    <path d="M44 236 q4 28 10 52" fill="none" stroke="#7dffa4" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+  </g>
+
+  <!-- frame 3 -->
+  <g transform="translate(314 0)">
+    <line x1="14" y1="322" x2="100" y2="322" stroke="#00ff41" stroke-opacity="0.25" stroke-dasharray="3 5"/>
+    <g fill="none" stroke="#00ff41" stroke-width="5" stroke-linecap="round">
+      <circle cx="57" cy="118" r="11" fill="#04100a"/>
+      <path d="M57 129 V205"/>
+      <path d="M57 148 L35 172 L26 166"/>
+      <path d="M57 148 L79 178 L84 196"/>
+      <path d="M57 205 L41 258 L31 312"/>
+      <path d="M57 205 L75 260 L83 315"/>
+    </g>
+    <path d="M76 232 q-6 30 -18 54" fill="none" stroke="#7dffa4" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+  </g>
+
+  <!-- frame 4 -->
+  <g transform="translate(456 0)">
+    <line x1="14" y1="322" x2="100" y2="322" stroke="#00ff41" stroke-opacity="0.25" stroke-dasharray="3 5"/>
+    <g fill="none" stroke="#00ff41" stroke-width="5" stroke-linecap="round">
+      <circle cx="57" cy="114" r="11" fill="#04100a"/>
+      <path d="M57 125 V200"/>
+      <path d="M57 144 L45 174 L42 190"/>
+      <path d="M57 144 L69 176 L64 194"/>
+      <path d="M57 200 L49 256 L47 315"/>
+      <path d="M57 200 L63 258 L61 315"/>
+    </g>
+    <path d="M48 236 q-4 28 -10 52" fill="none" stroke="#7dffa4" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#7dffa4" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <path d="M150 205 l6 0 m-2 -3 l2 3 l-2 3"/>
+    <path d="M292 205 l6 0 m-2 -3 l2 3 l-2 3"/>
+    <path d="M434 205 l6 0 m-2 -3 l2 3 l-2 3"/>
+  </g>
+
+  <text x="30" y="372" fill="#2f8a4f" font-family="'Courier New', monospace" font-size="9" letter-spacing="1">CONTACT / PASSING / CONTACT / PASSING</text>
+  <text x="570" y="372" fill="#2f8a4f" font-family="'Courier New', monospace" font-size="9" text-anchor="end">4 FRAMES</text>
+
+  <rect width="600" height="400" fill="url(#wcScan)"/>
+</svg>

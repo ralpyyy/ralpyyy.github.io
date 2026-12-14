@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="phTitle">
+  <title id="phTitle">Placeholder image — replace it in edit mode</title>
+  <defs>
+    <pattern id="phScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#04100a"/>
+  <rect x="24" y="24" width="752" height="452" fill="none" stroke="#00ff41" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 8"/>
+  <g stroke="#00ff41" stroke-opacity="0.25" stroke-width="1">
+    <path d="M400 190 V310"/>
+    <path d="M340 250 H460"/>
+  </g>
+  <circle cx="400" cy="250" r="42" fill="none" stroke="#00ff41" stroke-opacity="0.3" stroke-width="1"/>
+  <g font-family="'Courier New', monospace" text-anchor="middle">
+    <text x="400" y="352" fill="#7dffa4" font-size="20" letter-spacing="6">IMAGE</text>
+    <text x="400" y="380" fill="#43a565" font-size="11" letter-spacing="3">CHANGE IMAGE IN EDIT MODE</text>
+  </g>
+  <g stroke="#00ff41" stroke-opacity="0.5" fill="none" stroke-width="2">
+    <path d="M16 46 V16 H46"/>
+    <path d="M754 16 H784 V46"/>
+    <path d="M16 454 V484 H46"/>
+    <path d="M784 454 V484 H754"/>
+  </g>
+  <rect width="800" height="500" fill="url(#phScan)"/>
+</svg>

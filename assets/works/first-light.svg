@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-labelledby="flTitle">
+  <title id="flTitle">First Light: a silhouette of a person watching a glowing green sun rise over still water</title>
+  <defs>
+    <linearGradient id="flSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#010805"/>
+      <stop offset="0.65" stop-color="#052614"/>
+      <stop offset="1" stop-color="#0a3a22"/>
+    </linearGradient>
+    <linearGradient id="flWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04130b"/>
+      <stop offset="1" stop-color="#010604"/>
+    </linearGradient>
+    <radialGradient id="flGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00ff41" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="flScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#flWater)"/>
+  <rect width="600" height="250" fill="url(#flSky)"/>
+
+  <!-- rays -->
+  <g stroke="#00ff41" stroke-opacity="0.2" stroke-width="1">
+    <path d="M300 250 V86"/>
+    <path d="M240 250 L152 122"/>
+    <path d="M360 250 L448 122"/>
+    <path d="M270 250 L202 148"/>
+    <path d="M330 250 L398 148"/>
+  </g>
+
+  <!-- sun -->
+  <circle cx="300" cy="250" r="130" fill="url(#flGlow)"/>
+  <circle cx="300" cy="250" r="78" fill="#00ff41" opacity="0.85"/>
+  <circle cx="300" cy="250" r="78" fill="none" stroke="#d8ffe6" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- water covers the lower half of the sun -->
+  <rect y="250" width="600" height="150" fill="url(#flWater)"/>
+  <rect y="248" width="600" height="2" fill="#00ff41" opacity="0.6"/>
+
+  <!-- reflection -->
+  <ellipse cx="300" cy="262" rx="72" ry="6" fill="#00ff41" opacity="0.3"/>
+  <g fill="#00ff41" opacity="0.22">
+    <rect x="248" y="274" width="104" height="2"/>
+    <rect x="262" y="286" width="76" height="2"/>
+    <rect x="276" y="300" width="48" height="2"/>
+    <rect x="286" y="316" width="28" height="2"/>
+    <rect x="292" y="334" width="16" height="2"/>
+  </g>
+
+  <!-- figure -->
+  <g fill="#010503" stroke="#010503" stroke-linecap="round">
+    <circle cx="430" cy="192" r="8" stroke="none"/>
+    <path d="M430 200 V230" stroke-width="9"/>
+    <path d="M430 230 L421 250" stroke-width="8"/>
+    <path d="M430 230 L439 250" stroke-width="8"/>
+    <path d="M430 207 L417 220" stroke-width="7"/>
+    <path d="M430 207 L443 221" stroke-width="7"/>
+  </g>
+
+  <!-- birds -->
+  <g stroke="#7dffa4" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M112 112 q7 -7 14 0 q7 -7 14 0"/>
+    <path d="M148 92 q5 -5 10 0 q5 -5 10 0"/>
+    <path d="M92 140 q4 -4 8 0 q4 -4 8 0"/>
+  </g>
+
+  <!-- clouds -->
+  <g stroke="#7dffa4" stroke-opacity="0.16" stroke-width="2">
+    <path d="M40 170 H150"/>
+    <path d="M470 140 H560"/>
+    <path d="M60 200 H120"/>
+  </g>
+
+  <rect width="600" height="400" fill="url(#flScan)"/>
+</svg>

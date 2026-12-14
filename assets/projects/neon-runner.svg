@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="nrTitle">
+  <title id="nrTitle">Neon Runner: a blocky running character on a glowing grid below a green wireframe city, with a game HUD</title>
+  <defs>
+    <linearGradient id="nrSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020a05"/>
+      <stop offset="0.55" stop-color="#041a0e"/>
+      <stop offset="1" stop-color="#020a05"/>
+    </linearGradient>
+    <radialGradient id="nrGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00ff41" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nrFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00ff41" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="nrScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.18"/>
+    </pattern>
+    <filter id="nrBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#nrSky)"/>
+  <circle cx="400" cy="248" r="190" fill="url(#nrGlow)"/>
+
+  <!-- neon sun -->
+  <circle cx="400" cy="248" r="56" fill="#00ff41" opacity="0.1"/>
+  <circle cx="400" cy="248" r="56" fill="none" stroke="#00ff41" stroke-opacity="0.65" stroke-width="2"/>
+  <circle cx="400" cy="248" r="72" fill="none" stroke="#00ff41" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 9"/>
+
+  <!-- horizon -->
+  <rect x="0" y="299" width="800" height="2" fill="#00ff41" opacity="0.55"/>
+
+  <!-- perspective floor -->
+  <g stroke="#00ff41" stroke-opacity="0.28" stroke-width="1" fill="none">
+    <path d="M400 300 L-200 500"/>
+    <path d="M400 300 L0 500"/>
+    <path d="M400 300 L200 500"/>
+    <path d="M400 300 L400 500"/>
+    <path d="M400 300 L600 500"/>
+    <path d="M400 300 L800 500"/>
+    <path d="M400 300 L1000 500"/>
+    <path d="M0 314 H800" opacity="0.6"/>
+    <path d="M0 330 H800" opacity="0.7"/>
+    <path d="M0 352 H800" opacity="0.8"/>
+    <path d="M0 382 H800"/>
+    <path d="M0 422 H800"/>
+    <path d="M0 470 H800"/>
+  </g>
+  <rect x="0" y="300" width="800" height="200" fill="url(#nrFloor)"/>
+
+  <!-- distant city blocks -->
+  <g fill="#021108" stroke="#00ff41" stroke-opacity="0.22" stroke-width="1">
+    <rect x="40" y="238" width="52" height="62"/>
+    <rect x="104" y="214" width="38" height="86"/>
+    <rect x="154" y="252" width="46" height="48"/>
+    <rect x="596" y="226" width="44" height="74"/>
+    <rect x="652" y="246" width="58" height="54"/>
+    <rect x="722" y="218" width="36" height="82"/>
+  </g>
+  <g fill="#00ff41" opacity="0.5">
+    <rect x="50" y="250" width="3" height="3"/>
+    <rect x="62" y="266" width="3" height="3"/>
+    <rect x="76" y="250" width="3" height="3"/>
+    <rect x="114" y="230" width="3" height="3"/>
+    <rect x="126" y="248" width="3" height="3"/>
+    <rect x="610" y="240" width="3" height="3"/>
+    <rect x="624" y="258" width="3" height="3"/>
+    <rect x="666" y="260" width="3" height="3"/>
+    <rect x="732" y="232" width="3" height="3"/>
+    <rect x="746" y="252" width="3" height="3"/>
+  </g>
+
+  <!-- runner sprite -->
+  <g transform="translate(302 300) scale(4.2)">
+    <g filter="url(#nrBlur)" fill="#00ff41" opacity="0.55">
+      <rect x="4" y="0" width="4" height="4"/>
+      <rect x="3" y="4" width="6" height="6"/>
+      <rect x="1" y="5" width="2" height="3"/>
+      <rect x="0" y="8" width="2" height="3"/>
+      <rect x="9" y="5" width="2" height="2"/>
+      <rect x="11" y="7" width="2" height="3"/>
+      <rect x="3" y="10" width="2" height="5"/>
+      <rect x="1" y="15" width="3" height="2"/>
+      <rect x="7" y="10" width="2" height="4"/>
+      <rect x="9" y="14" width="3" height="2"/>
+    </g>
+    <g fill="#00ff41">
+      <rect x="4" y="0" width="4" height="4"/>
+      <rect x="3" y="4" width="6" height="6"/>
+      <rect x="1" y="5" width="2" height="3"/>
+      <rect x="0" y="8" width="2" height="3"/>
+      <rect x="9" y="5" width="2" height="2"/>
+      <rect x="11" y="7" width="2" height="3"/>
+      <rect x="3" y="10" width="2" height="5"/>
+      <rect x="1" y="15" width="3" height="2"/>
+      <rect x="7" y="10" width="2" height="4"/>
+      <rect x="9" y="14" width="3" height="2"/>
+    </g>
+  </g>
+  <g stroke="#00ff41" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round">
+    <path d="M268 340 H236"/>
+    <path d="M272 352 H248"/>
+    <path d="M282 364 H262"/>
+  </g>
+
+  <!-- HUD -->
+  <g font-family="'Courier New', monospace" letter-spacing="2">
+    <text x="28" y="40" fill="#7dffa4" font-size="15">SCORE 00420</text>
+    <text x="28" y="60" fill="#2f8a4f" font-size="11">HI 01337</text>
+    <text x="772" y="40" fill="#7dffa4" font-size="15" text-anchor="end">DIST 1.2KM</text>
+    <rect x="640" y="50" width="132" height="6" fill="none" stroke="#1f8a45"/>
+    <rect x="642" y="52" width="92" height="2" fill="#00ff41"/>
+    <text x="28" y="472" fill="#2f8a4f" font-size="10">GODOT BUILD // WIP</text>
+    <text x="772" y="472" fill="#2f8a4f" font-size="10" text-anchor="end">60 FPS</text>
+  </g>
+
+  <!-- corner brackets -->
+  <g stroke="#00ff41" stroke-opacity="0.5" fill="none" stroke-width="2">
+    <path d="M16 46 V16 H46"/>
+    <path d="M754 16 H784 V46"/>
+    <path d="M16 454 V484 H46"/>
+    <path d="M784 454 V484 H754"/>
+  </g>
+
+  <rect width="800" height="500" fill="url(#nrScan)"/>
+</svg>
